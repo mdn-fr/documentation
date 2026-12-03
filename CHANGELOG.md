@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.3](https://github.com/mdn-fr/documentation/compare/v1.1.2...v1.1.3) (2026-12-03)
+
+
+### Miscellaneous
+
+* **deps-dev:** bump lefthook from 2.2.2 to 2.2.4 ([#122](https://github.com/mdn-fr/documentation/issues/122)) ([fd4f267](https://github.com/mdn-fr/documentation/commit/fd4f267d19dc7615ec72f6c6acbbb33b779d962f))
+* **deps:** bump lucide-react from 1.70.0 to 1.84.0 ([#123](https://github.com/mdn-fr/documentation/issues/123)) ([ad29160](https://github.com/mdn-fr/documentation/commit/ad29160ca3c3820bbcb1888fe3a7fb61fbb32909))
+* **deps:** bump posthog-docusaurus from 2.0.5 to 2.0.7 ([#119](https://github.com/mdn-fr/documentation/issues/119)) ([867aa14](https://github.com/mdn-fr/documentation/commit/867aa140ddbc73edec9c366dc9fbb7195f940894))
+* **deps:** bump the codeql-action group with 2 updates ([#121](https://github.com/mdn-fr/documentation/issues/121)) ([9ad86b1](https://github.com/mdn-fr/documentation/commit/9ad86b1627ef87c081fa7ab52d6199c692037a5a))
+
 ## [1.1.2](https://github.com/mdn-fr/documentation/compare/v1.1.1...v1.1.2) (2026-11-09)
 
 
