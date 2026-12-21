@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.1.3](https://github.com/mdn-fr/documentation/compare/v1.1.2...v1.1.3) (2026-12-21)
+
+
+### Miscellaneous
+
+* **deps-dev:** bump lefthook from 2.2.2 to 2.2.4 ([#122](https://github.com/mdn-fr/documentation/issues/122)) ([fd4f267](https://github.com/mdn-fr/documentation/commit/fd4f267d19dc7615ec72f6c6acbbb33b779d962f))
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.3 ([#135](https://github.com/mdn-fr/documentation/issues/135)) ([81adc99](https://github.com/mdn-fr/documentation/commit/81adc996950e85feedef2a385e59bf5c2075bf0d))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#125](https://github.com/mdn-fr/documentation/issues/125)) ([0c51e0b](https://github.com/mdn-fr/documentation/commit/0c51e0be306c947d2343c682342016b2adfde1c0))
+* **deps:** bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 ([#132](https://github.com/mdn-fr/documentation/issues/132)) ([381c07f](https://github.com/mdn-fr/documentation/commit/381c07fcbae4e1303e4ab2a71113779151741f85))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#133](https://github.com/mdn-fr/documentation/issues/133)) ([00d6684](https://github.com/mdn-fr/documentation/commit/00d66843e120a3d9b2d1ff32a49b4b3b31a8e389))
+* **deps:** bump lucide-react from 1.70.0 to 1.84.0 ([#123](https://github.com/mdn-fr/documentation/issues/123)) ([ad29160](https://github.com/mdn-fr/documentation/commit/ad29160ca3c3820bbcb1888fe3a7fb61fbb32909))
+* **deps:** bump lucide-react from 1.84.0 to 1.94.0 ([#136](https://github.com/mdn-fr/documentation/issues/136)) ([509eac2](https://github.com/mdn-fr/documentation/commit/509eac2d2cda4f2f1e4982eb561ee3c2cdf70141))
+* **deps:** bump posthog-docusaurus from 2.0.5 to 2.0.7 ([#119](https://github.com/mdn-fr/documentation/issues/119)) ([867aa14](https://github.com/mdn-fr/documentation/commit/867aa140ddbc73edec9c366dc9fbb7195f940894))
+* **deps:** bump the codeql-action group with 2 updates ([#121](https://github.com/mdn-fr/documentation/issues/121)) ([9ad86b1](https://github.com/mdn-fr/documentation/commit/9ad86b1627ef87c081fa7ab52d6199c692037a5a))
+* **deps:** bump the codeql-action group with 2 updates ([#127](https://github.com/mdn-fr/documentation/issues/127)) ([4194522](https://github.com/mdn-fr/documentation/commit/4194522c0deaa21a83e01c339ac8ee22df9687e5))
+
+
+### Bug Fixes
+
+* **ci:** node version bump ([7e32ada](https://github.com/mdn-fr/documentation/commit/7e32adadbd163adcdcea8b6472d4d027ef97c528))
+
 ## [1.1.2](https://github.com/mdn-fr/documentation/compare/v1.1.1...v1.1.2) (2026-11-09)
 
 
